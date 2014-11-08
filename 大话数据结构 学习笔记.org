@@ -21,11 +21,11 @@ public:
 	int SeqlistLength();
 
 private:
-	int iPos;
-	int iLength;
+	int iPos;                           // 顺序表的实际长度
+	int iLength;                        // 顺序表存储长度 必须大于实际长度 
 
 
-	int * pStore;
+	int * pStore;                     // 实际存储结构 
 };
 
 #+END_EXAMPLE
