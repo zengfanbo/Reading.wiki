@@ -1,8 +1,9 @@
 * 线性表
 ** 顺序表 
-* 逻辑形态 ： a1a2a3a4....an
-* 存储形态:  a1a2a3a4...an (n 一个确定数）
-=class Seqlist
+- 逻辑形态 ： a1a2a3a4....an
+- 存储形态:  a1a2a3a4...an (n 一个确定数）
+#+BEGIN_EXAMPLE
+class Seqlist
 {
 public:
 	Seqlist();
@@ -25,4 +26,8 @@ private:
 
 
 	int * pStore;
-};=
+};
+
+#+END_EXAMPLE
+
+
