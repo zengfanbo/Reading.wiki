@@ -30,4 +30,3 @@ private:
 
 #+END_EXAMPLE
 
-$e=e^x
