@@ -38,9 +38,29 @@ private:
 int storeValue;
 }
 #+END_EXAMPLE
+
 1.默认参数
 定义两个构造函数，一个接受intialValue,一个使零参数的构造函数。后者是隐
-含的
+含的，因为在单参数构造函数中initalValue 是可选的。默认就是使用0
+2.初始化列表
+使用初始化列表来直接初始化数据成员。这个在数据成员具有复杂的初始化的类
+型的时候，使用初始化代替代码中的赋值语句可以节省好多时间。
+3. explicit 构造函数避免出现类型转换的问题
+4. 常量成员函数
+只进行检测但是不改变状态的成为访问函数，改变状态的是修改函数
+#+BEGIN_EXAMPLE
+#ifndef IntCell_H
+#define IntCell_H
+
+class IntCell
+{
+public:
+explicit IntCell(int initalValue = 0);
+int read() const;
+void write(int x);
+};
+#endif
+#+END_EXAMPLE
 ** 算法和算法分析
 - 算法性质： 有穷性、确定性、可行性、输入、输出
 - 好算法应该达到的目标： 正确性、可读性、健壮性、效率和低存储
