@@ -2,7 +2,9 @@
 
 # linux 系统编程
 ##  linux 错误处理函数
-
+``` latex
+VA = ImageBase + RVA
+```
 
 ``` c
 
